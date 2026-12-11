@@ -5,4 +5,4 @@ compatibility_date = "2026-06-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "hava-bourse-db"
-database_id = "0da6d111-f7c8-4441-8784-c0ddb570145d"
+database_id = "0b63f748-d1e9-4093-9eff-3ecf2f115e85"
